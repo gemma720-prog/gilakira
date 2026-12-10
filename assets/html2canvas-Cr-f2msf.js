@@ -1,0 +1,1 @@
+import{t as e}from"./exportBrief-BRIVhakg.js";export default e();
