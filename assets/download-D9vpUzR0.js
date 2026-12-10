@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./exportBrief-CmTuNTWD.js","./ui-CLK5K7Jc.js","./index-CYzQe9uQ.js","./index-BQq6UOul.css"])))=>i.map(i=>d[i]);
+import{t as e}from"./index-CYzQe9uQ.js";async function t(t,n){let{exportBrief:r}=await e(async()=>{let{exportBrief:e}=await import(`./exportBrief-CmTuNTWD.js`);return{exportBrief:e}},__vite__mapDeps([0,1,2,3]),import.meta.url);await r(t,n)}export{t};
