@@ -1,0 +1,1 @@
+function e(e,t){return t?{key:e,vars:t}:{key:e}}export{e as t};
